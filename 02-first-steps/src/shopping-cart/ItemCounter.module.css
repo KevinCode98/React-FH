@@ -1,0 +1,18 @@
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.item-itemName-span {
+  width: 150px;
+}
+
+.red {
+  color: red;
+}
+
+.black {
+  color: black;
+}
